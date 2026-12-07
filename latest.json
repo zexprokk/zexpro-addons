@@ -66,6 +66,19 @@
         }
       ],
       "updatedAt": "2026-11-24T18:28:35.307Z"
+    },
+    "lecram": {
+      "version": "15.6.31",
+      "tag": "lecram-v15.6.31",
+      "notes": [],
+      "files": [
+        {
+          "name": "renodx-dlss5-Lecram-v15.6.31-Chs.addon64",
+          "size": 22576640,
+          "url": "https://github.com/zexprokk/zexpro-addons/releases/download/lecram-v15.6.31/renodx-dlss5-Lecram-v15.6.31-Chs.addon64"
+        }
+      ],
+      "updatedAt": "2026-12-07T13:58:07.569Z"
     }
   },
   "app": {
