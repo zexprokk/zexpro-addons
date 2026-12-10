@@ -82,27 +82,23 @@
     }
   },
   "app": {
-    "version": "3.3.0",
-    "tag": "app-v3.3.0",
+    "version": "4.0.0",
+    "tag": "app-v4.0.0",
     "manifestUrl": "https://github.com/zexprokk/zexpro-addons/releases/download/app-vlatest/update-manifest.json",
-    "objectsSize": 129752186,
+    "objectsSize": 169559505,
     "fullSize": 0,
     "notes": [
-      "DLSS5 zeXPro一键部署安装器 v3.3.0更新内容，完整包网盘链接再最底部",
-      "1.新增欧卡2完美兼容雪月画质插件专属安装方案.",
-      "2.新增绕过蓝色星原反作弊补丁，在安装页右下角扩展补丁内.",
-      "3.A卡望月插件升级到最新DLSSNR-AMD 0.1.0-hotfix",
-      "4.将目前所有可升级插件版本内置进了安装器里面，其中gitc2.1.0最新版据说画面有瑕疵不作为默认安装版本，在下拉菜单里是可下载状态.",
-      "5.修复个别游戏安装完成时明明安装正确一切正常 但是诊断修复面板总是主动提示需要更换Vk图形接口的bug，并改为不在主动提醒，用户如遇到问题主动点击诊断修复再开始修复流程。",
-      "6.修复少数用户之前有旧版本在线升级失败的缓存文件时导致触发bug没了在线升级按钮的问题.",
-      "7.修复安装lecram插件缺少帧生成文件的bug，这个主要是个MFG插件安装时也需要同类型文件导致的.并补上了lecram近期新版本插件需要的NR host文件和streamline\\2.14.16",
-      "8.优化a卡诊断修复功能流程，提升成功率",
-      "9优化部分ui布局和文本",
-      "10.优化了同时安装lecram和MFG帧生成插件的文件放入逻辑，主要是解决这俩插件帧生成相关功能重复的问题，原则上我们使用时是二选一，你想用lecram插件自己带的帧生成就不用安装MFG. 安装了MFG那lecram插件里的帧生成设置就要保持关闭状态.MFG的设置页面在reshade顶部标签最右边那个，安装lecram后游戏里是shift和home一起按呼出",
-      "链接: https://pan.baidu.com/s/1wozSqJ16FFU6e99oJ_zkfw?pwd=8mvi 提取码: 8mvi",
-      "https://pan.quark.cn/s/a5dd8b3044fd?pwd=mVH6",
-      "提取码：mVH6"
+      "DLSS5 zeXPro一键部署安装器 v4.0.0",
+      "1.N卡新游戏方案A新增一个我做的新插件，给有dlss的游戏用的，界面精美 / 完整新手引导 / 截图与 A-B 对比 / 不额外占显存",
+      "2.新增20 30帧生成解锁补丁，只有20 30显卡安装插件时在安装页能看到，仅支持dx12且原生支持帧生成的游戏。",
+      "3.A卡opt新增中文汉化",
+      "4.新增DLSS/ Streamline版本更新，在插件安装页右下角有入口，方便一些发售后就没更新过dlss和英伟达框架的游戏，有些游戏帧生成或者dlss不正常工作时需要更新。",
+      "5，所有插件最新版本已经内置。",
+      "6.修复3.3.0发现的一些小bug，也可能新增了一些bug，等待反馈。",
+      "链接：https://pan.quark.cn/s/203a07de8e56?pwd=RaFM",
+      "提取码：RaFM",
+      "链接: https://pan.baidu.com/s/1q361Em3f5siXlbRA8fO2Iw?pwd=zexp 提取码: zexp"
     ],
-    "publishedAt": "2026-11-29T02:56:48.381Z"
+    "publishedAt": "2026-12-10T14:32:21.914Z"
   }
 }
