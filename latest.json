@@ -112,12 +112,12 @@
       ],
       "files": [
         {
-          "name": "zeXPro-dlss5.addon64",
+          "name": "zeXPro-dlss5-v1.0.4.addon64",
           "size": 4138496,
-          "url": "https://github.com/zexprokk/zexpro-addons/releases/download/zexpro-v1.0.4/zeXPro-dlss5.addon64"
+          "url": "https://github.com/zexprokk/zexpro-addons/releases/download/zexpro-v1.0.4/zeXPro-dlss5-v1.0.4.addon64"
         }
       ],
-      "updatedAt": "2026-12-10T20:34:58.987Z"
+      "updatedAt": "2026-12-10T20:40:45.029Z"
     }
   },
   "app": {
