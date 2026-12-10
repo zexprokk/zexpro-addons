@@ -106,12 +106,14 @@
     }
   },
   "app": {
-    "version": "4.0.0",
-    "tag": "app-v4.0.0",
+    "version": "4.0.1",
+    "tag": "app-v4.0.1",
     "manifestUrl": "https://github.com/zexprokk/zexpro-addons/releases/download/app-vlatest/update-manifest.json",
-    "objectsSize": 169559505,
+    "objectsSize": 169559138,
     "fullSize": 0,
     "notes": [
+      "DLSS5 zeXPro一键部署安装器 v4.0.1",
+      "新增一个4.0.1的更新：20 30显卡帧生成补丁检测到有反作弊的游戏会置灰不给安装，该更新解除了这个限制。",
       "DLSS5 zeXPro一键部署安装器 v4.0.0",
       "1.N卡新游戏方案A新增一个我做的新插件，给有dlss的游戏用的，界面精美 / 完整新手引导 / 截图与 A-B 对比 / 不额外占显存",
       "2.新增20 30帧生成解锁补丁，只有20 30显卡安装插件时在安装页能看到，仅支持dx12且原生支持帧生成的游戏。",
@@ -123,6 +125,6 @@
       "提取码：RaFM",
       "链接: https://pan.baidu.com/s/1q361Em3f5siXlbRA8fO2Iw?pwd=zexp 提取码: zexp"
     ],
-    "publishedAt": "2026-12-10T14:32:21.914Z"
+    "publishedAt": "2026-12-10T17:33:04.526Z"
   }
 }
