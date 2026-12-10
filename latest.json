@@ -1,6 +1,30 @@
 {
   "installers": [
     {
+      "version": "DLSS5 zeXPro一键部署安装器 v4.0.0",
+      "file": "",
+      "sizeMb": 0,
+      "sha256": "",
+      "baidu": {
+        "url": "https://pan.baidu.com/s/1q361Em3f5siXlbRA8fO2Iw?pwd=zexp",
+        "code": "zexp"
+      },
+      "quark": {
+        "url": "https://pan.quark.cn/s/203a07de8e56?pwd=RaFM",
+        "code": "RaFM"
+      },
+      "notes": [
+        "DLSS5 zeXPro一键部署安装器 v4.0.0",
+        "1.N卡新游戏方案A新增一个我做的新插件，给有dlss的游戏用的，界面精美 / 完整新手引导 / 截图与 A-B 对比 / 不额外占显存",
+        "2.新增20 30帧生成解锁补丁，只有20 30显卡安装插件时在安装页能看到，仅支持dx12且原生支持帧生成的游戏。",
+        "3.A卡opt新增中文汉化",
+        "4.新增DLSS/ Streamline版本更新，在插件安装页右下角有入口，方便一些发售后就没更新过dlss和英伟达框架的游戏，有些游戏帧生成或者dlss不正常工作时需要更新。",
+        "5，所有插件最新版本已经内置。",
+        "6.修复3.3.0发现的一些小bug，也可能新增了一些bug，等待反馈。"
+      ],
+      "publishedAt": "2026-12-10T14:44:49.371Z"
+    },
+    {
       "version": "3.2.4",
       "file": "",
       "sizeMb": 0,
