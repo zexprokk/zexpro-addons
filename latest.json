@@ -121,25 +121,30 @@
     }
   },
   "app": {
-    "version": "4.0.1",
-    "tag": "app-v4.0.1",
+    "version": "4.0.3",
+    "tag": "app-v4.0.3",
     "manifestUrl": "https://github.com/zexprokk/zexpro-addons/releases/download/app-vlatest/update-manifest.json",
-    "objectsSize": 169559138,
+    "objectsSize": 171356586,
     "fullSize": 0,
     "notes": [
-      "DLSS5 zeXPro一键部署安装器 v4.0.1",
-      "新增一个4.0.1的更新：20 30显卡帧生成补丁检测到有反作弊的游戏会置灰不给安装，该更新解除了这个限制。",
-      "DLSS5 zeXPro一键部署安装器 v4.0.0",
-      "1.N卡新游戏方案A新增一个我做的新插件，给有dlss的游戏用的，界面精美 / 完整新手引导 / 截图与 A-B 对比 / 不额外占显存",
-      "2.新增20 30帧生成解锁补丁，只有20 30显卡安装插件时在安装页能看到，仅支持dx12且原生支持帧生成的游戏。",
-      "3.A卡opt新增中文汉化",
-      "4.新增DLSS/ Streamline版本更新，在插件安装页右下角有入口，方便一些发售后就没更新过dlss和英伟达框架的游戏，有些游戏帧生成或者dlss不正常工作时需要更新。",
-      "5，所有插件最新版本已经内置。",
-      "6.修复3.3.0发现的一些小bug，也可能新增了一些bug，等待反馈。",
-      "链接：https://pan.quark.cn/s/203a07de8e56?pwd=RaFM",
-      "提取码：RaFM",
-      "链接: https://pan.baidu.com/s/1q361Em3f5siXlbRA8fO2Iw?pwd=zexp 提取码: zexp"
+      "追加v4.0.3紧急小更新：修复zexpro新插件在gta6启动器里鼠标点不到面板的问题",
+      "增加新插件在4k显示时的文本和面板大小",
+      "DLSS5 zeXPro—键部署安装器v4.0.1",
+      "新增一个4.0.1的更新：2030显卡帧生成补丁检测到有反作弊的游戏会置灰不给安装，该更新解除了这个限制。",
+      "DLSS5zeXPro一键部署安装器v4.0.0",
+      "1.N卡新游戏方案A新增一个我做的新插件，给有dss的游戏用的，界面精美/完整新手引得/",
+      "截图与A-B对比/不额外占显存",
+      "·2.新增2030帧生成解锁补丁，只有2030显卡安装插件时在安装页能看到，仅支持dx12目原生",
+      "支持帧生成的游戏。",
+      "·3.A卡opt新增中文汉化",
+      "·4新增DLSS/Streamline版本更新，在插件安装页右下角有入口，方便一些发售后就没更新过",
+      "dss和英伟达框架的游戏，有些游戏帧生成或者dss不正常工作时需要更新。",
+      "·5，所有插件最新版本已经内置。",
+      "·6.修复3.3.0发现的一些小bug，也可能新增了一些bug，等待反馈。",
+      "·链接：https://pan.quark.cn/s/203a07de8e56?pwd=RaFM",
+      "·提取码：RaFM",
+      "·链接:https://pan.baidu.com/s/1q361Em3f5siXIbRA8fO2lw?pwd=zexp提取码:zexp"
     ],
-    "publishedAt": "2026-12-10T17:33:04.526Z"
+    "publishedAt": "2026-12-11T02:42:09.923Z"
   }
 }
