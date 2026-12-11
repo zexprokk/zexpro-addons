@@ -144,7 +144,7 @@
     "fullSize": 0,
     "notes": [
       "追加v4.0.3紧急小更新：修复zexpro新插件在gta6启动器里鼠标点不到面板的问题",
-      "增加新插件在4k显示时的文本和面板大小",
+      "增加新插件在4k显示时的文本和面板大小，补了4.0.3的全量包度盘地址",
       "DLSS5 zeXPro—键部署安装器v4.0.1",
       "新增一个4.0.1的更新：2030显卡帧生成补丁检测到有反作弊的游戏会置灰不给安装，该更新解除了这个限制。",
       "DLSS5zeXPro一键部署安装器v4.0.0",
@@ -157,10 +157,11 @@
       "dss和英伟达框架的游戏，有些游戏帧生成或者dss不正常工作时需要更新。",
       "·5，所有插件最新版本已经内置。",
       "·6.修复3.3.0发现的一些小bug，也可能新增了一些bug，等待反馈。",
-      "·链接：https://pan.quark.cn/s/203a07de8e56?pwd=RaFM",
-      "·提取码：RaFM",
-      "·链接:https://pan.baidu.com/s/1q361Em3f5siXIbRA8fO2lw?pwd=zexp提取码:zexp"
+      "链接：https://pan.quark.cn/s/9be97c530e9b?pwd=i6By",
+      "提取码：i6By",
+      "链接: https://pan.baidu.com/s/1RKDAhSajjd6zCAXB_PTF8w?pwd=zexp",
+      "提取码: zexp"
     ],
-    "publishedAt": "2026-12-11T02:42:09.923Z"
+    "publishedAt": "2026-12-11T07:53:11.003Z"
   }
 }
