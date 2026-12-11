@@ -1,6 +1,22 @@
 {
   "installers": [
     {
+      "version": "4.0.3",
+      "file": "",
+      "sizeMb": 0,
+      "sha256": "",
+      "baidu": {
+        "url": "https://pan.baidu.com/s/1RKDAhSajjd6zCAXB_PTF8w?pwd=zexp",
+        "code": "zexp"
+      },
+      "quark": {
+        "url": "https://pan.quark.cn/s/9be97c530e9b?pwd=i6By",
+        "code": "i6By"
+      },
+      "notes": [],
+      "publishedAt": "2026-12-11T07:48:28.215Z"
+    },
+    {
       "version": "DLSS5 zeXPro一键部署安装器 v4.0.0",
       "file": "",
       "sizeMb": 0,
