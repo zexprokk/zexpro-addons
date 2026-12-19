@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "product": "lmb-launcher",
+  "updatedAt": "2026-12-19T02:40:44.978Z",
+  "app": {
+    "version": "0.6.4",
+    "tag": "lmb-v0.6.4",
+    "mode": "incremental",
+    "publishedAt": "2026-12-19T02:40:22.446Z",
+    "notes": [
+      "优化改进"
+    ],
+    "links": {
+      "baidu": {
+        "url": "啊啊啊啊啊啊啊啊啊啊的啊的测试",
+        "code": ""
+      },
+      "quark": {
+        "url": "啊啊啊啊啊啊啊啊打赏点测试",
+        "code": ""
+      }
+    },
+    "manifestUrl": "https://github.com/zexprokk/zexpro-addons/releases/download/lmb-vlatest/lmb-update-manifest.json",
+    "objectsSize": 51192484,
+    "filesCount": 5
+  },
+  "installers": [
+    {
+      "version": "0.6.4",
+      "file": "larp-more-better-v0.6.4-chs.zip",
+      "sizeMb": 0,
+      "baidu": {
+        "url": "啊啊啊啊啊啊啊啊啊啊的啊的测试",
+        "code": ""
+      },
+      "quark": {
+        "url": "啊啊啊啊啊啊啊啊打赏点测试",
+        "code": ""
+      },
+      "updatedAt": "2026-12-19T02:40:44.978Z"
+    }
+  ]
+}
