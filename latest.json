@@ -121,17 +121,17 @@
       "updatedAt": "2026-12-10T14:43:49.370Z"
     },
     "zexpro": {
-      "version": "1.0.8",
-      "tag": "zexpro-v1.0.8",
+      "version": "1.0.9",
+      "tag": "zexpro-v1.0.9",
       "notes": [],
       "files": [
         {
-          "name": "zeXPro-dlss5-v1.0.8.addon64",
-          "size": 4144640,
-          "url": "https://github.com/zexprokk/zexpro-addons/releases/download/zexpro-v1.0.8/zeXPro-dlss5-v1.0.8.addon64"
+          "name": "zeXPro-dlss5-v1.0.9.addon64",
+          "size": 4144128,
+          "url": "https://github.com/zexprokk/zexpro-addons/releases/download/zexpro-v1.0.9/zeXPro-dlss5-v1.0.9.addon64"
         }
       ],
-      "updatedAt": "2026-12-15T17:31:20.622Z"
+      "updatedAt": "2026-12-22T04:31:57.755Z"
     }
   },
   "app": {
