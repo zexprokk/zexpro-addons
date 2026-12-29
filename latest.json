@@ -1,6 +1,22 @@
 {
   "installers": [
     {
+      "version": "4.0.7",
+      "file": "",
+      "sizeMb": 0,
+      "sha256": "",
+      "baidu": {
+        "url": "https://pan.baidu.com/s/1a_V1LB1bovJt8IQUFS4ntw?pwd=zexp",
+        "code": "zexp"
+      },
+      "quark": {
+        "url": "https://pan.quark.cn/s/d510026f7999?pwd=vepK",
+        "code": "vepK"
+      },
+      "notes": [],
+      "publishedAt": "2026-12-29T07:37:21.867Z"
+    },
+    {
       "version": "4.0.3",
       "file": "",
       "sizeMb": 0,
